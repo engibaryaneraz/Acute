@@ -1,0 +1,1 @@
+<svg class="<?php echo esc_attr( $class ); ?>" xmlns="http://www.w3.org/2000/svg" width="6.0819" height="9.7433" viewBox="0 0 6.0819 9.7433"><path fill="none" stroke="currentColor" stroke-miterlimit="10" d="m.334.372 5 4.5-5 4.5"/></svg>

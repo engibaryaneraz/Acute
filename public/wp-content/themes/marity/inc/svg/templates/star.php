@@ -1,0 +1,1 @@
+<svg class="<?php echo esc_attr( $class ); ?>" xmlns="http://www.w3.org/2000/svg" width="14" height="13" viewBox="0 0 14 13"><defs><style>.star-svg{fill:none;stroke:#000;stroke-linecap:round;stroke-linejoin:round;}</style></defs><polygon class="star-svg" points="7 0.5 9.009 4.45 13.5 5.084 10.25 8.158 11.017 12.5 7 10.45 2.983 12.5 3.75 8.158 0.5 5.084 4.991 4.45 7 0.5"/></svg>

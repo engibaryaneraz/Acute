@@ -1,0 +1,26 @@
+1.1.1
+- Updated Qode Framework to 1.2.6
+- Updated Revolution Slider to 6.7.34
+- Updated Marity Core to 1.2
+- Updated Search template helper functions
+- Updated WPML config file
+- Improved Google Map API compatibility
+- Improved PHP 8.3 compatibility
+- Improved pagination helper functions
+- Improved back to top scrolling
+- Fixed translation loading
+- Minor fixes
+
+1.1
+- Added WPML config file
+- Updated Qode Framework to 1.2.4
+- Updated Marity Core plugin to 1.1
+- Updated Revolution Slider plugin to 6.7.20
+- Updated FontAwesome icons pack to 6.6.0
+- Updated Swiper script to 8.4.5
+- Improved Google Map API compatibility
+- Improved PHP 8.3 compatibility
+- Improved Elementor compatibility
+- Improved theme's security
+- Fixed read more links not working properly for blog list and portfolio list shortcodes
+- Minor fixes
